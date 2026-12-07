@@ -525,3 +525,38 @@ python summary.py
 | 조성준 | 우성윤 | 장준환 | 김찬희 | 지연궁 |
 |:---:|:---:|:---:|:---:|:---:|
 | 팀장 · CI/CD | MLOps 스택 | 서비스 스택 · API | 데이터 · 모델 | 데이터 · 모델 |
+
+
+
+## 개인 담당 업무 (My Contributions)
+
+### 우성윤 | MLOps Infrastructure Engineer
+
+- **프로젝트 기간:** 2026.10.29 ~ 2026.11.25
+- **프로젝트 유형:** NHN Cloud AI 팩토리 MLOps 부트캠프 팀 프로젝트
+- **담당 역할:** MLOps 인프라 구축 및 운영
+
+### 주요 수행 업무
+
+| 구분 | 수행 내용 |
+|---|---|
+| Cloud Infrastructure | NHN Cloud 기반 Private MLOps 인스턴스 환경 구성 |
+| Container | Docker Compose 기반 MLOps 서비스 구축 |
+| Experiment Tracking | MLflow Tracking Server 및 Model Registry 구축 |
+| Database | PostgreSQL 연동 및 추론 결과 저장 스키마 구성 |
+| Object Storage | NHN Object Storage 기반 모델 아티팩트 저장 환경 구축 |
+| Security | SSH 포트포워딩 및 Grafana DB 최소 권한 설정 |
+| Backup & Recovery | PostgreSQL DB 백업 및 복원 테스트 |
+| CI/CD | GitHub Actions 및 NCR 기반 이미지 배포 환경 구성 참여 |
+
+### 주요 트러블슈팅
+
+- Grafana DB 조회 계정의 과도한 접근 권한을 발견하고 추론 관련 테이블에만 SELECT 권한을 부여하도록 개선
+- Private 인스턴스의 MLflow 접근 제한을 SSH 포트포워딩으로 해결
+- PostgreSQL 백업 파일 생성 및 복원 테스트를 통한 데이터 복구 가능성 검증
+
+### 프로젝트를 통해 얻은 역량
+
+클라우드 기반 MLOps 인프라를 직접 구축하며 모델 학습, 실험 관리, 모델 저장, 서비스 배포 및 모니터링으로 이어지는 전체 운영 흐름을 경험했습니다. 또한 데이터베이스 권한 관리와 백업·복원 작업을 통해 시스템의 보안 및 안정성을 고려한 인프라 운영 역량을 쌓았습니다.
+
+
